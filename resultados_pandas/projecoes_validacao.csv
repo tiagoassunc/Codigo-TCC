@@ -1,0 +1,4 @@
+indicador,treino,teste,mae_linear,mae_holt,mae_logit,cobertura_ic_linear,cobertura_ic_holt,cobertura_ic_logit,n_teste,melhor,alfa_holt_treino,beta_holt_treino
+Usuários de internet (% da população),2010-2020,2021-2024,5.6077367599686845,10.772491795858645,1.651072547268491,1,1,4,4,Logit,0.6,0.82
+Banda larga fixa (assinaturas por 100 hab.),2010-2020,2021-2024,2.3950704228726734,1.3776669513017454,,0,4,,4,Holt,0.67,0.99
+P&D (% do PIB),2010-2020,2021-2023,0.022209272814955883,0.030333427262203855,,3,3,,3,Linear,0.99,0.06

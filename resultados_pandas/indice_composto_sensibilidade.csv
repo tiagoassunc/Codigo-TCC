@@ -1,0 +1,19 @@
+variante,indice_BRA,posicao_BRA,spearman_com_base,pos_BRA,pos_CHN,pos_USA,pos_IND,pos_MEX,pos_KOR,pos_DEU,pos_ZAF,pos_RUS
+sem: Reservas de terras raras (% mundo),31.589908361141433,6,0.9833333333333333,6,3,4,7,8,1,2,9,5
+sem: Produção de terras raras (% mundo),33.48691895541675,6,0.9833333333333333,6,3,4,7,8,1,2,9,5
+sem: Exportações de alta tecnologia (% manuf.),32.075296612880386,6,1.0,6,2,4,7,8,1,3,9,5
+sem: Bens TIC (% export. de bens),33.548647350478475,6,0.9833333333333333,6,3,4,7,8,1,2,9,5
+sem: Bens TIC (% import. de bens) – invertido,25.21531401714514,6,0.9666666666666667,6,2,3,8,7,1,4,9,5
+sem: Usuários de internet (% pop.),29.367365231020408,7,0.9833333333333333,7,2,4,6,8,1,3,9,5
+sem: Banda larga fixa (por 100 hab.),30.741317002583397,6,0.9833333333333333,6,3,4,7,8,1,2,9,5
+"sem: Servidores seguros (por mi hab., log10)",31.121465992063335,6,1.0,6,2,4,7,8,1,3,9,5
+sem: P&D (% PIB),31.92474984075985,6,1.0,6,2,4,7,8,1,3,9,5
+"sem: Patentes de residentes (por mi hab., log10)",30.44168427806502,5,0.9666666666666667,5,3,4,7,8,1,2,9,6
+sem: Serviços TIC (% export. de serviços),33.5027200119826,6,0.9333333333333333,6,3,4,9,7,1,2,8,5
+pesos iguais por indicador (sem dimensões),32.5494693222721,6,1.0,6,2,4,7,8,1,3,9,5
+sem transformação log10,23.847920168982498,5,0.9666666666666667,5,2,4,8,7,1,3,9,6
+"com pesquisadores/mi (BRA = 2014, IND = 2020)",29.48543639667583,6,0.9833333333333333,6,3,4,7,8,1,2,9,5
+sem a dimensão D1 (só D2 e D3),32.58224384272241,6,0.9166666666666666,6,4,2,7,9,1,3,8,5
+anterior: ausentes do USGS = 0,31.28289253460947,6,0.9666666666666667,6,2,3,7,9,1,4,8,5
+anterior: serviços TIC em D3,33.474870617712014,6,0.9833333333333333,6,3,4,7,8,1,2,9,5
+especificação anterior completa (ausentes = 0 e serviços TIC em D3),33.574546092909046,6,0.9666666666666667,6,2,3,7,9,1,4,8,5

@@ -1,0 +1,7 @@
+# Ambiente da versão pandas (item PD-01): ambiente virtual .venv, Python 3.11
+# Instalação: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Somente métodos estatísticos clássicos; nenhuma biblioteca de aprendizado de máquina.
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2

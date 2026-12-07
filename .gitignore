@@ -1,0 +1,16 @@
+# Verificação independente em biblioteca padrão (não publicada)
+/scripts/
+/resultados/
+
+# Cópias de documentos de terceiros (PDFs e páginas HTML)
+/brutos/
+
+# Notas de trabalho e relatórios internos
+/fontes*.md
+/rodada*.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

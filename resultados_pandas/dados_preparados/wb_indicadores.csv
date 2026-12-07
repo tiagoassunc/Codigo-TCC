@@ -1,0 +1,18 @@
+codigo,nome,ultima_atualizacao_wdi,ano_min,ano_max,n_obs
+BM.GSR.CMCP.ZS,"Communications, computer, etc. (% of service imports, BoP)",2026-11-11,2010,2025,144
+BX.GSR.CCIS.ZS,"ICT service exports (% of service exports, BoP)",2026-11-11,2010,2025,144
+GB.XPD.RSDV.GD.ZS,Research and development expenditure (% of GDP),2026-11-11,2010,2024,124
+IP.PAT.RESD,"Patent applications, residents",2026-11-11,2010,2024,135
+IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),2026-11-11,2010,2024,135
+IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),2026-11-11,2010,2024,135
+IT.NET.SECR.P6,Secure Internet servers (per 1 million people),2026-11-11,2010,2024,135
+IT.NET.USER.ZS,Individuals using the Internet (% of population),2026-11-11,2010,2025,137
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2026-11-11,2010,2025,144
+SP.POP.SCIE.RD.P6,Researchers in R&D (per million people),2026-11-11,2010,2024,107
+SP.POP.TOTL,"Population, total",2026-11-11,2010,2025,144
+TM.VAL.ICTG.ZS.UN,ICT goods imports (% total goods imports),2026-11-11,2010,2024,132
+TM.VAL.MRCH.CD.WT,Merchandise imports (current US$),2026-11-11,2010,2025,144
+TX.VAL.ICTG.ZS.UN,ICT goods exports (% of total goods exports),2026-11-11,2010,2024,132
+TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),2026-11-11,2010,2025,144
+TX.VAL.TECH.CD,High-technology exports (current US$),2026-11-11,2010,2024,132
+TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2026-11-11,2010,2024,132

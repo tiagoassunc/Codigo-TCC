@@ -1,0 +1,14 @@
+hipotese,componente,indicador,condicao_brasil_vs_mediana,n_paises,valor_BRA,mediana,posicao_BRA_1_maior,condicao_atendida,atendida_regra_fraca,empate_com_mediana
+H1,posse de materiais,Reservas de terras raras (% mundo),acima,6,14.666666666666666,7.133333333333333,2/6,sim,sim,não
+H1,posse de materiais,"Produção de terras raras (% mundo, 2025e)",acima,6,0.5128205128205128,0.7051282051282051,5/6,não,não,não
+H1,conversão em capacidade produtiva,Exportações de alta tecnologia (% manuf.),acima,9,11.1103644206652,18.5723946411049,7/9,não,não,não
+H1,conversão em capacidade produtiva,Cobertura export./import. de bens TIC,acima,9,0.041813666513412166,0.41308291637988964,9/9,não,não,não
+H2,consumo,Usuários de internet (milhões),acima,9,179.0613559186507,135.57379678741904,4/9,sim,sim,não
+H2,consumo,Usuários de internet (% pop.) [contexto],acima,9,84.46347227,92.0,6/9,contexto (não contado),não,não
+H2,infraestrutura,Banda larga fixa (por 100 hab.),abaixo,9,24.079199344422,27.1333512124875,6/9,sim,sim,não
+H2,infraestrutura,Servidores seguros (por mi hab.),abaixo,9,6941.17408045006,11902.38307173,6/9,sim,sim,não
+H2,dependência,Import. de serv. de comunicação/computação (% import. serv.),acima,9,54.4229269100601,43.9859711987293,3/9,sim,sim,não
+H2,dependência,Serviços TIC (% export. de serviços),abaixo,9,12.5746509091821,11.3576255374221,3/9,não,não,não
+H3,capital humano e P&D,"P&D (% PIB, último ano)",acima,9,1.1938,1.1938,5/9,não,sim,sim
+H3,capital humano e P&D,Pesquisadores por mi hab. (2014),acima,8,903.20079,2087.36985,6/8,não,não,não
+H3,capital humano e P&D,Patentes de residentes por mi hab. (2024),acima,9,27.132258102510907,149.66278750818685,7/9,não,não,não

@@ -1,0 +1,13 @@
+variante,hipotese,atendidos,indicadores,proporcao_pct,veredito,muda_vs_base
+base (mediana estrita; H2 sem dupla contagem),H1,1,4,25.0,não confirmada,não
+base (mediana estrita; H2 sem dupla contagem),H2,4,5,80.0,parcialmente confirmada,não
+base (mediana estrita; H2 sem dupla contagem),H3,0,3,0.0,não confirmada,não
+regra fraca (>= / <= mediana; empate atendido),H1,1,4,25.0,não confirmada,não
+regra fraca (>= / <= mediana; empate atendido),H2,4,5,80.0,parcialmente confirmada,não
+regra fraca (>= / <= mediana; empate atendido),H3,1,3,33.3,parcialmente confirmada,sim
+"H2 contando usuários (% pop.) em consumo, acima da mediana",H1,1,4,25.0,não confirmada,não
+"H2 contando usuários (% pop.) em consumo, acima da mediana",H2,4,6,66.7,parcialmente confirmada,não
+"H2 contando usuários (% pop.) em consumo, acima da mediana",H3,0,3,0.0,não confirmada,não
+regra fraca + usuários (% pop.) contado,H1,1,4,25.0,não confirmada,não
+regra fraca + usuários (% pop.) contado,H2,4,6,66.7,parcialmente confirmada,não
+regra fraca + usuários (% pop.) contado,H3,1,3,33.3,parcialmente confirmada,sim

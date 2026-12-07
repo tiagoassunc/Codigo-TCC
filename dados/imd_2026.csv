@@ -1,0 +1,10 @@
+iso3,pais,posicao_imd_2026,pontuacao_imd_2026,observacao
+USA,Estados Unidos,1,100.00,
+CHN,China,7,94.06,
+KOR,Coreia do Sul,10,93.13,
+DEU,Alemanha,18,89.95,
+IND,India,46,72.00,
+BRA,Brasil,54,66.23,serie BRA: 2022=53; 2023=55; 2024=52; 2025=52; 2026=54
+ZAF,Africa do Sul,55,65.81,
+MEX,Mexico,63,57.77,
+RUS,Russia,,,nao incluida no ranking 2026
